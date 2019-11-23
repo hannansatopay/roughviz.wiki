@@ -1,5 +1,3 @@
-<h2 id="API">API</h2>
-
 ### <code id="Bar">roughviz.bar</code>
 Required
 - `labels`: Labels with which to construct chart.
