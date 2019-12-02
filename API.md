@@ -30,6 +30,7 @@ Optional
 - `yLabel` [string]: Label for y-axis.
 - `width` [number]: Width of the chart (in pixels).
 - `height` [number]: Height of the chart (in pixels).
+- `interactive` [boolean]: Whether or not chart is interactive. Default: `true`.
 
 ### <code id="BarH">roughviz.barh</code>
 Required
@@ -63,6 +64,7 @@ Optional
 - `yLabel` [string]: Label for y-axis.
 - `width` [number]: Width of the chart (in pixels).
 - `height` [number]: Height of the chart (in pixels).
+- `interactive` [boolean]: Whether or not chart is interactive. Default: `true`.
 
 ### <code id="Donut">roughviz.donut</code>
 Required
@@ -85,6 +87,7 @@ Optional
 - `title` [string]: Chart title. Optional.
 - `titleFontSize` [string]: Font-size for chart title. Default: `'1rem'`.
 - `tooltipFontSize` [string]: Font-size for tooltip. Default: `'0.95rem'`.
+- `interactive` [boolean]: Whether or not chart is interactive. Default: `true`.
 
 ### <code id="Pie">roughviz.pie</code>
 Required
@@ -107,6 +110,7 @@ Optional
 - `title` [string]: Chart title. Optional.
 - `titleFontSize` [string]: Font-size for chart title. Default: `'1rem'`.
 - `tooltipFontSize` [string]: Font-size for tooltip. Default: `'0.95rem'`.
+- `interactive` [boolean]: Whether or not chart is interactive. Default: `true`.
 
 ### <code id="StackedBar">roughviz.stackedbar</code>
 Required
@@ -140,3 +144,4 @@ Optional
 - `yLabel` [string]: Label for y-axis.
 - `width` [number]: Width of the chart (in pixels).
 - `height` [number]: Height of the chart (in pixels).
+- `interactive` [boolean]: Whether or not chart is interactive. Default: `true`.
